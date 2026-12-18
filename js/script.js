@@ -35,7 +35,7 @@ jumpButton.addEventListener("click", () => {
   rocketIcon.animate(
     [
       { transform: 'translateY(0)'},
-      { transform: 'translsateY(-45px)'},
+      { transform: 'translateY(-45px)'},
       { transform: 'translateY(0)' }
     ],
     {
